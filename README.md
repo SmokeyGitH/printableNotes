@@ -25,7 +25,7 @@ Make sure you have **Python 3.8** or higher installed on your system.
 
 ### 1. Clone or Download the Repository
 Clone this repository or create a new folder on your computer:
-```bash
+```
 git clone [https://github.com/your-username/dark-mode-note-converter.git](https://github.com/your-username/dark-mode-note-converter.git)
 cd dark-mode-note-converter
 ```

@@ -117,7 +117,7 @@ with gr.Blocks(title="Compressed Coaching Note Converter", theme=gr.themes.Soft(
     gr.Markdown(
         """
         # 📚 Compressed Coaching Note Converter
-        Convert dark-mode PDF notes into **lightweight, print-ready PDFs** ($2-5\text{ MB}$ output sizes).
+        Convert dark-mode PDF notes into **lightweight, print-ready PDFs**.
         """
     )
     

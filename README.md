@@ -30,8 +30,6 @@ git clone [https://github.com/your-username/dark-mode-note-converter.git](https:
 cd dark-mode-note-converter
 ```
 Create a Virtual Environment (Optional, but recommended)
-Bash
-
 # On Windows
 ```
 python -m venv venv

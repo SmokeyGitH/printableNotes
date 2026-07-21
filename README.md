@@ -1,5 +1,5 @@
 # printableNotes
-Note the code is AI generated*
+Note: The code is AI generated. 
 A simple small python based app to convert online coaching class notes which are written on black background to a printable form.
 Coaching Note PDF ConverterAn intuitive, local web application designed to convert dark-background lecture slides and handwritten coaching notes into clean, print-friendly PDFs.
 Key Features:Ultra-Compressed Output: Uses optimized JPEG compression and true grayscale encoding to keep file sizes light (2MB - 5MB per PDF) without sacrificing text clarity.
